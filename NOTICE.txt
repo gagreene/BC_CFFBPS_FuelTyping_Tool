@@ -1,0 +1,5 @@
+BC CFFBPS Fuel Typing Tool
+Copyright (c) Gregory A. Greene
+
+The Apache License 2.0 applies to the source code in this repository.
+The publication in Supplementary_Data carries its own terms.
